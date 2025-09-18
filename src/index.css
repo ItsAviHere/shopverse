@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ✅ Reusable input style */
+.form-input {
+  @apply w-full p-3 border border-gray-300 rounded-md bg-white text-gray-800 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-400;
+}
+body {
+  background-color: #111827; /* Tailwind gray-900 */
+  color: white;
+   
+}
+/* Sare elements pe Poppins apply karne ke liye */
+body, html {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Agar chahe to headings aur paragraphs ko alag weight de sakte ho */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600; /* Bold headings */
+}
+
+p, span, a, li {
+    font-weight: 400; /* Normal text */
+}
+
